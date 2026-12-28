@@ -27,7 +27,7 @@ sito/
 │   ├── lettore.css     stile del lettore — UNICA COPIA
 │   ├── lettore.js      comportamento del lettore — UNICA COPIA
 │   └── <collana>/      index.html + <volume>.html + <volume>-<racconto>.html + <volume>-cover.jpg
-├── avventure/          <slug>-web.html + <slug>.pdf + <slug>-stampa.pdf + <slug>-cover.jpg
+├── avventure/          <slug>-web.html + <slug>.pdf + <slug>-stampa.pdf + <slug>-personaggi.pdf + <slug>-cover.jpg
 ├── libri/              <slug>.epub + <slug>.jpg (copertine full-size)
 ├── design-system/      copia vendorizzata del design system del club
 ├── llms.txt            mappa del sito in Markdown, per chi lo legge con una macchina
@@ -168,6 +168,9 @@ rosso esiste `--accento`; `--primary` è il rosso dei **fondi**. Se aggiungi tes
 
 - gli `-interno.html` e i loro PDF (Grimorio completo);
 - le pagine degli omnibus;
-- qualunque cosa riassuma o riproduca il contenuto dei manuali degli editori.
+- qualunque cosa riassuma o riproduca il contenuto dei manuali degli editori. **Unica eccezione,
+  decisa dall'utente (dicembre 2026):** le schede dei personaggi pronti delle avventure di Brancalonia
+  (`avventure/<slug>-personaggi.pdf`, accodate anche ai PDF dell'avventura), perché servono a giocare
+  con i manuali.
 
 In caso di dubbio su un documento nuovo: se non ha un `--url`, non è pubblicabile. Chiedi.
